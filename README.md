@@ -20,3 +20,12 @@ Experienced developers are encouraged to point out mistakes and suggest better w
 Please use GitHub Issues to report bugs or suggest features. Pull requests are welcome but will be reviewed before being merged.
 
 This is a passion project made by two friends for fun, experimentation, and learning. Don't expect perfection, but do expect us to keep improving the game.
+## ❤️ Support Development
+
+Meridian is a free passion project developed by two friends learning game development.
+
+If you enjoy the game and want to support its continued development, voluntary contributions are greatly appreciated but never required.
+
+**[Support us via Cash App](https://cash.app/$Doomslayer126)**
+
+All gameplay features will remain accessible regardless of whether you contribute.
