@@ -19,6 +19,16 @@ Experienced developers are encouraged to point out mistakes and suggest better w
 
 Please use GitHub Issues to report bugs or suggest features. Pull requests are welcome but will be reviewed before being merged.
 
+## Development Team
+
+Age of Nations — The World of Meridian is independently developed and jointly owned by its two founders.
+
+- **Sauce23-dev** — Co-Founder & Lead Developer
+- **[Friend's Username]** — Co-Founder & Game Designer
+
+Both founders contribute to the game's direction, mechanics, worldbuilding, and continued development.
+
+All rights reserved in the team's original copyrighted material.
 This is a passion project made by two friends for fun, experimentation, and learning. Don't expect perfection, but do expect us to keep improving the game.
 ## ❤️ Support Development
 
