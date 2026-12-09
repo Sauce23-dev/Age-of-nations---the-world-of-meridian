@@ -28,4 +28,6 @@ If you enjoy the game and want to support its continued development, voluntary c
 
 **[Support us via Cash App](https://cash.app/$Doomslayer126)**
 
-All gameplay features will remain accessible regardless of whether you contribute.
+All gameplay features will remain accessible regardless of whether you contribute, although we might send an A-10 Warthog to blow up your house (in War Thunder, of course).
+
+For legal reasons, we're War Thunder players, not defense contractors. We can't even afford an A-10.
