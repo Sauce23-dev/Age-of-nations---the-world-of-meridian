@@ -1,2 +1,22 @@
 # Age-of-nations---the-world-of-meridian
 Age of Nations — The World of Meridian. A multiplayer grand strategy game set on a fictional planet, featuring technological development, customizable military equipment, diplomacy, revolutions, and emergent world history. Vibecoded (vibe-coded because none of us know how to code and are using this to learn) game stemming from a discord idea and game server
+Community Playtesting & Contributions
+
+Age of Nations — The World of Meridian is an experimental grand strategy game currently in alpha development.
+
+We're a two-person development team with little programming experience, using AI-assisted development to turn a random Discord game idea into an actual playable game while learning how to code along the way.
+
+We welcome:
+- Bug reports
+- Gameplay feedback
+- Balancing suggestions
+- Performance improvements
+- Code reviews
+- Multiplayer testing
+- Constructive criticism
+
+Experienced developers are encouraged to point out mistakes and suggest better ways of implementing existing systems.
+
+Please use GitHub Issues to report bugs or suggest features. Pull requests are welcome but will be reviewed before being merged.
+
+This is a passion project made by two friends for fun, experimentation, and learning. Don't expect perfection, but do expect us to keep improving the game.
