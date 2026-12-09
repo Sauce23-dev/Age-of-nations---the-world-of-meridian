@@ -1,2 +1,2 @@
 # Age-of-nations---the-world-of-meridian
-Vibecoded game stemming from a discord idea and game server
+Age of Nations — The World of Meridian. A multiplayer grand strategy game set on a fictional planet, featuring technological development, customizable military equipment, diplomacy, revolutions, and emergent world history. Vibecoded game stemming from a discord idea and game server
