@@ -1,0 +1,3 @@
+Meridian 1.0 Alpha 3
+Stop Alpha 2, extract to a new folder, run START_SERVER.bat. Open http://localhost:3000. Friend uses the same Tailscale address. New lobby required.
+Host controls shared clock: one hour per second at 1x; 30-day months. Starts paused at 08:00. Critical news stops server clock. Economy is credited daily; monthly research and AI remain monthly. Starting tax supplement guarantees a 100-credit monthly baseline surplus before disruption or optional spending. No automatic debt; shortfalls are clamped at zero (no arrears simulation). Other simulation remains local, not authoritative; multiplayer warfare and secure intelligence are not synchronized. No save migration.
