@@ -2,6 +2,22 @@
 Age of Nations — The World of Meridian. A multiplayer grand strategy game set on a fictional planet, featuring technological development, customizable military equipment, diplomacy, revolutions, and emergent world history. Vibecoded (vibe-coded because none of us know how to code and are using this to learn) game stemming from a discord idea and game server
 Community Playtesting & Contributions
 
+(about the game and established lore)
+## Age of Nations — The World of Meridian
+
+An age of steam. A world on the brink of change.
+
+Age of Nations is a grand strategy game set in Meridian, a fictional fantasy world that has remained in a prolonged steampunk age for hundreds of years.
+
+The year is 1890 SC. Steam-powered machinery dominates civilization, vast railway networks connect industrial cities, armored landships roam battlefields, and enormous steam-powered fleets command the oceans. Despite centuries of industrial development, many technological breakthroughs remain undiscovered.
+
+Across five continents, 100 nations compete for power, resources, territory and influence. Ancient rivalries, political instability, revolutionary movements and competing military philosophies threaten the established world order.
+
+Take control of a nation or rise from the ranks of a revolutionary movement. Manage your economy, design military equipment, develop new technologies, establish alliances and write the doctrines that will shape future warfare.
+
+Will you preserve the established Steam Age, pioneer the next technological revolution, or build an empire that will endure for centuries?
+
+The future of Meridian is yours to determine.
 Age of Nations — The World of Meridian is an experimental grand strategy game currently in alpha development.
 
 We're a two-person development team with little programming experience, using AI-assisted development to turn a random Discord game idea into an actual playable game while learning how to code along the way.
