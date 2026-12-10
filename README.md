@@ -24,7 +24,7 @@ Please use GitHub Issues to report bugs or suggest features. Pull requests are w
 Age of Nations — The World of Meridian is independently developed and jointly owned by its two founders.
 
 - **Sauce23-dev** — Co-Founder & Lead Developer
-- **[Friend's Username]** — Co-Founder & Game Designer
+- **AirsoftmastR** — Co-Founder & Game Designer
 
 Both founders contribute to the game's direction, mechanics, worldbuilding, and continued development.
 
