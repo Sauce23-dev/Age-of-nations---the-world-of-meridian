@@ -19,6 +19,10 @@ Experienced developers are encouraged to point out mistakes and suggest better w
 
 Please use GitHub Issues to report bugs or suggest features. Pull requests are welcome but will be reviewed before being merged.
 
+## Gameplay Screenshots
+<img width="904" height="646" alt="image" src="https://github.com/user-attachments/assets/a94e33e1-bbec-4e50-9d32-591549c4fef3" />
+<img width="907" height="652" alt="image" src="https://github.com/user-attachments/assets/66c726a7-c917-4cff-bd2e-3c55c9780c7f" />
+
 ## Development Team
 
 Age of Nations — The World of Meridian is independently developed and jointly owned by its two founders.
