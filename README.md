@@ -40,4 +40,4 @@ If you enjoy the game and want to support its continued development, voluntary c
 
 All gameplay features will remain accessible regardless of whether you contribute, although we might send an A-10 Warthog to blow up your house (in War Thunder, of course).
 
-For legal reasons, we're War Thunder players, not defense contractors. We can't even afford an A-10. (although if you buy the game we might be able to afford the a-10 [side note, its probably going towards war thunder and stuff soo])
+For legal reasons, we're War Thunder players, not defense contractors. We can't even afford an A-10. (although if you buy the game we might be able to afford the A-10 [side note, it's probably going towards War Thunder and stuff soo])
